@@ -1,0 +1,20 @@
+test_actor_guest (test_services.ServicesTest.test_actor_guest) ... ok
+test_book_crud (test_services.ServicesTest.test_book_crud) ... ok
+test_book_invalid (test_services.ServicesTest.test_book_invalid) ... ok
+test_catalog (test_services.ServicesTest.test_catalog) ... ok
+test_excel_errors (test_services.ServicesTest.test_excel_errors) ... ok
+test_export (test_services.ServicesTest.test_export) ... ok
+test_import_mixed (test_services.ServicesTest.test_import_mixed) ... ok
+test_last_copy (test_services.ServicesTest.test_last_copy) ... ok
+test_login (test_services.ServicesTest.test_login) ... ok
+test_profile (test_services.ServicesTest.test_profile) ... ok
+test_records (test_services.ServicesTest.test_records) ... ok
+test_register_errors (test_services.ServicesTest.test_register_errors) ... ok
+test_register_limits (test_services.ServicesTest.test_register_limits) ... ok
+test_staff (test_services.ServicesTest.test_staff) ... ok
+test_status (test_services.ServicesTest.test_status) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.575s
+
+OK
