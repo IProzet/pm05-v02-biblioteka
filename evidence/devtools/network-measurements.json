@@ -1,0 +1,54 @@
+{
+  "before": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2098,
+      "uncompressed": 2098
+    },
+    {
+      "path": "/static/style.css",
+      "status": 200,
+      "bytes": 5000,
+      "uncompressed": 5000
+    },
+    {
+      "path": "/static/app.js",
+      "status": 200,
+      "bytes": 6708,
+      "uncompressed": 6708
+    },
+    {
+      "path": "/api/catalog",
+      "status": 200,
+      "bytes": 4574,
+      "uncompressed": 4574
+    }
+  ],
+  "after": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1081,
+      "uncompressed": 2111
+    },
+    {
+      "path": "/static/style.min.css",
+      "status": 200,
+      "bytes": 4951,
+      "uncompressed": 4951
+    },
+    {
+      "path": "/static/app.min.js",
+      "status": 200,
+      "bytes": 5985,
+      "uncompressed": 5985
+    },
+    {
+      "path": "/api/catalog",
+      "status": 200,
+      "bytes": 765,
+      "uncompressed": 4574
+    }
+  ]
+}

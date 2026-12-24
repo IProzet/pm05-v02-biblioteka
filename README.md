@@ -44,4 +44,4 @@ domain.py задаёт роли и правила, services.py реализуе�
     python -m coverage run --include=services.py -m unittest discover -s tests -v
     python -m coverage report -m
 
-В evidence находятся фактические протоколы. Рядом с исходниками лежит history.bundle. Для просмотра истории выполните git clone history.bundle pm05-history и git -C pm05-history log --oneline. Проверена работа с MariaDB 11.8 и Chromium. Для повторной сборки установщика откройте windows/installer.nsi в NSIS 3.
+Схема версии 2 с индексами и триггерами находится в db/schema.sql. В design/prototype.html можно открыть макеты трёх экранов. Их рабочие версии показаны в evidence/ui. В evidence/devtools сохранены снимки Network и Performance и таблица размеров ответов до и после оптимизации. В evidence также находятся протоколы тестирования. Рядом с исходниками лежит history.bundle. Для просмотра истории выполните git clone history.bundle pm05-history и git -C pm05-history log --oneline. Проверена работа с MariaDB 11.8 и Chromium. Для повторной сборки установщика откройте windows/installer.nsi в NSIS 3.
