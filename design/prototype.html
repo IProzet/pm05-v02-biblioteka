@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Библиотека. Макеты экранов</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#282828;background:#fff;font:18px Arial,sans-serif}
+header,nav,main{padding:15px 34px}header{font-weight:bold;font-size:24px;border-bottom:1px solid #898989;background:#ededed}
+header span{float:right;font-weight:normal;font-size:16px;margin-top:6px}nav{display:flex;gap:25px;border-bottom:1px solid #aaa}
+a{color:inherit;text-underline-offset:5px}main{max-width:1180px;margin:auto}h1{font-size:28px;margin:12px 0 16px}
+.tools,footer{display:flex;gap:12px;align-items:center;margin:14px 0}.tools label{flex:1}
+input,select,button,.button{font:inherit;background:#fff;border:1px solid #777;padding:7px 12px;color:#303030;border-radius:4px}
+button,.button{cursor:pointer}.button{text-decoration:none;display:inline-block}input{width:100%;margin-top:5px}select{margin-top:5px;display:block}
+table{width:100%;border-collapse:collapse;font-size:16px}td,th{padding:11px 9px;border-bottom:1px solid #a6a6a6;text-align:left}th{background:#e8e8e8}small{color:#555}
+footer{justify-content:flex-end}dialog{border:2px solid #666;padding:22px;width:365px}dialog::backdrop{background:#5555}dialog h2{margin:0 0 18px;font-size:22px}dialog p{margin:9px 0}section[hidden]{display:none}
+</style></head>
+<body><header>Библиотека <span>Библиотекарь</span></header>
+<nav><a href="#catalog">Каталог</a><a href="#records">Бронирования</a></nav>
+<main><section id="catalog"><h1>Каталог книг</h1><div class="tools"><label>Поиск по названию или автору<input placeholder="Название книги или автор"></label><label>Сортировка<select><option>По названию</option></select></label></div>
+<table><thead><tr><th>Код</th><th>Книга</th><th>Автор</th><th>Свободно</th><th>Действие</th></tr></thead><tbody>
+<tr><td>Б-0001</td><td>Название книги</td><td>Автор</td><td>1 из 2</td><td><a class="button" href="#reserve">Бронь</a></td></tr>
+<tr><td>Б-0002</td><td>Название книги</td><td>Автор</td><td>2 из 2</td><td><a class="button" href="#reserve">Бронь</a></td></tr>
+<tr><td>Б-0003</td><td>Название книги</td><td>Автор</td><td>0 из 1</td><td>Занято</td></tr></tbody></table>
+<footer><span>Назад</span><span>Страница 1</span><span>Далее</span></footer></section>
+<section id="records" hidden><h1>Бронирования</h1><div class="tools"><span class="button">Скачать CSV</span><span class="button">Скачать Excel</span></div>
+<table><thead><tr><th>№</th><th>Читатель</th><th>Книга</th><th>Статус</th><th>Действия</th></tr></thead><tbody>
+<tr><td>12</td><td>Логин</td><td>Название книги</td><td>Забронировано</td><td>Выдать · Отменить · Талон</td></tr>
+<tr><td>11</td><td>Логин</td><td>Название книги</td><td>Выдано</td><td>Принять возврат · Талон</td></tr>
+<tr><td>10</td><td>Логин</td><td>Название книги</td><td>Возвращено</td><td>Талон</td></tr></tbody></table></section>
+<dialog id="dialog"><h2>Бронирование</h2><p>Название выбранной книги</p><p>Автор</p><p>Свободных экземпляров: 1</p><div class="tools"><a class="button" href="#catalog">Закрыть</a><a class="button" href="#records">Подтвердить</a></div></dialog></main>
+<script>
+function render(){const view=location.hash.slice(1)||"catalog",d=document.getElementById("dialog");
+document.getElementById("catalog").hidden=view==="records";document.getElementById("records").hidden=view!=="records";
+if(view==="reserve"&&!d.open)d.showModal();else if(view!=="reserve"&&d.open)d.close();}
+window.addEventListener("hashchange",render);document.querySelector("dialog").addEventListener("cancel",()=>{location.hash="catalog"});render();
+</script></body></html>
